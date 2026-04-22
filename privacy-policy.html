@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bude - Privacy Policy</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            line-height: 1.7;
+            color: #1a1a2e;
+            background: #f8f9fa;
+            padding: 20px;
+        }
+        .container {
+            max-width: 720px;
+            margin: 40px auto;
+            background: #fff;
+            border-radius: 16px;
+            padding: 48px 40px;
+            box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+        }
+        h1 {
+            font-size: 28px;
+            color: #6C63FF;
+            margin-bottom: 8px;
+        }
+        .updated {
+            font-size: 14px;
+            color: #888;
+            margin-bottom: 32px;
+        }
+        h2 {
+            font-size: 20px;
+            color: #1a1a2e;
+            margin-top: 32px;
+            margin-bottom: 12px;
+        }
+        p, li {
+            font-size: 15px;
+            color: #444;
+            margin-bottom: 12px;
+        }
+        ul { padding-left: 24px; }
+        li { margin-bottom: 8px; }
+        strong { color: #1a1a2e; }
+        a { color: #6C63FF; }
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 24px;
+            border-top: 1px solid #eee;
+            font-size: 13px;
+            color: #aaa;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Privacy Policy for BUDE App</h1>
+        <p class="updated"><strong>Last Updated:</strong> March 24, 2026</p>
+
+        <p>Welcome to <strong>BUDE</strong>, a premium parenting and baby tracking application designed with privacy and security as the foundational core. This Privacy Policy explains how we collect, use, and strictly protect your data.</p>
+
+        <h2>1. End-to-End Encryption (E2EE) Promise</h2>
+        <p>Your child's health, sleep, feeding, and diaper logs are highly sensitive. To ensure absolute privacy, BUDE employs an End-to-End Encryption (E2EE) architecture.</p>
+        <ul>
+            <li><strong>Your Data is Yours:</strong> All log data and milestones are encrypted locally on your device <em>before</em> they are transmitted to our Cloud servers.</li>
+            <li><strong>Master Key Security:</strong> The encryption keys generated for your child's profile are securely stored in your device's biometric vault (Face ID / Touch ID / Keychain).</li>
+            <li><strong>Zero-Knowledge Architecture:</strong> BUDE developers, Firebase administrators, and third-party services <em>cannot</em> decrypt or read your unencrypted diary logs or milestones. We only store the scrambled ciphertext.</li>
+        </ul>
+
+        <h2>2. Information We Collect</h2>
+        <p>Because of our strict E2EE policy, the information we actively collect and have readable access to is minimal:</p>
+        <ul>
+            <li><strong>Authentication Data:</strong> Your email address, encrypted authentication tokens, and basic profile name used for account recovery.</li>
+            <li><strong>Device Information:</strong> Push notification tokens (FCM Tokens) required to send you local reminders (e.g., vaccine schedules).</li>
+            <li><strong>Crash Reports (Opt-In):</strong> Anonymous crash analytics to fix bugs and improve performance on low-end devices.</li>
+        </ul>
+
+        <h2>3. Data Sharing and Co-Parenting</h2>
+        <p>BUDE allows you to share access with a Co-Parent or Teacher securely.</p>
+        <ul>
+            <li>When you add a Caretaker, we employ <strong>RSA Key Wrapping</strong>. The app securely queries the authorized individual's 2048-bit Public Key and re-encrypts a standalone copy of your child's Master AES Key exclusively for them.</li>
+            <li><strong>You are in Control:</strong> Everything is heavily structured via Firestore isolated sub-collections, allowing you to instantly revoke keys from the UI and remove individuals from your child's vault.</li>
+        </ul>
+
+        <h2>4. Third-Party Services</h2>
+        <p>BUDE relies on Google's Firebase infrastructure for secure authentication and cloud synchronization:</p>
+        <ul>
+            <li><strong>Firebase Authentication:</strong> Handles secure sign-in (Google/Apple/Email).</li>
+            <li><strong>Cloud Firestore &amp; Storage:</strong> Stores the securely encrypted backup of your logs and photos.</li>
+            <li><strong>Google Generative AI:</strong> Processes images <em>only when explicitly requested</em> (e.g., analyzing medical documents or creating memory headlines). Images are deleted immediately after analysis and are NOT used to train Google's models.</li>
+        </ul>
+
+        <h2>5. Offline Functionality</h2>
+        <p>BUDE is designed to work completely offline seamlessly. Any photos or records added offline are stored in a secure local sandbox on your phone and automatically synchronize to your encrypted cloud backup when internet access is restored.</p>
+
+        <h2>6. Your Rights</h2>
+        <p>Under global privacy laws (GDPR, CCPA), you have the right to request the deletion of your account. Deleting your account from the Profile settings will permanently wipe all encrypted data and storage blobs from our servers.</p>
+
+        <h2>Contact Us</h2>
+        <p>If you have any questions regarding your privacy or our cryptography implementation, please contact the developer team through the app's Support section or via email at <a href="mailto:support@budeapp.com">support@budeapp.com</a>.</p>
+
+        <div class="footer">
+            &copy; 2026 Bude App. All rights reserved.
+        </div>
+    </div>
+</body>
+</html>
